@@ -11,7 +11,7 @@ def _load_face_cascade():
     return None
 
 
-def detect_faces_in_frames(frames, scale_factor=1.05, min_neighbors=3, min_size=(40, 40)):
+def detect_faces_in_frames(frames, scale_factor=1.05, min_neighbors=2, min_size=(40, 40)):
     """
     Detect the primary face in each BGR frame using Haar Cascade.
 
